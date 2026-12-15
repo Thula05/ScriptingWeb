@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
+<header id="Header">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mad Libs</title>
@@ -14,31 +14,69 @@
 
     <link rel="stylesheet" href="css/madlibs.css">
 
-    <div class="container bg-secondary">
+    <div class="container-fluid ">
         <div class="row ">
-            <div class="col-sm-12 my-5">
-                <h1>Mad Libs</h1>
+            <div class="col-sm-6 my-5 ibm-plex-mono-bold">
+                <h1>MadLibs - A Sci-fi Story</h1>
+
+            </div>
+
+            <div class=" col-sm-6 ">
+                
             </div>
         </div>
     </div>
 
-</head>
+</header>
+
+
+
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark sticky-top">
+    <div class="container-fluid ">
+      <a class="navbar-brand" href="index.html"> <img class="img-fluid " src="images/2.jpg" alt="Logo"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse " id="collapsibleNavbar">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="">Home</a>
+                </li>
+                <li class="nav-item"> 
+                    <a class="nav-link" href="#instructions"> Instructions </a>
+                </li>
+                 <li class="nav-item"> 
+                    <a class="nav-link" href="#form"> Form </a>
+                </li>
+                <li class="nav-item">
+                   <a class="nav-link" href="#story_output"> Story</a>
+   
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
 
 <body>
 
     <section id="instructions">
 
-        <div class="container">
+        <div class="container-fluid mybox">
             <div class="row">
-                <div class="col-sm-12 py-5">
+                <div class="col-sm-12 py-5 img-fluid ">
 
-                    <h2 class=" text-center">Here are the instructions</h2>
+                    <h2 class=" text-center ibm-plex-mono-bold">Here are the instructions</h2>
+
+                    <br>
 <hr>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae voluptate dicta itaque eos quis
-                        maiores, nihil adipisci ducimus voluptas autem blanditiis quidem nemo reiciendis aspernatur
-                        minima quasi deleniti pariatur velit. Ducimus quas non itaque quidem enim, harum at, id aliquam,
-                        blanditiis est odit doloribus veritatis. Illum praesentium illo nisi ducimus?</p>
+                    <p class=" ibm-plex-mono-medium">To use the Mad Libs , start by entering a word into each input box. Once all the boxes are filled in, click the Generate Story button to create your completed Mad Libs story. Read through the story to see how your words have changed it. You can also click the Shuffle button to randomise the words and create a new crazy version of the story. </p>
                         <hr>
+
+                        <br>
+
+                        <img class=" text-center mx-auto d-block img-fluid  " style="width: 1020px; height: 500px;" src="images/halo_2_environment_by_vladmrk_d97vwer.jpg" alt="Background">
                 </div>
             </div>
         </div>
@@ -46,10 +84,11 @@
 
     </section>
 
-    <section id="form">
+    <section id="form" class="ibm-plex-mono-regular  form">
 
-        <div class="container py-5">
+        <div class="container-fluid py-5 my-box">
             <div class="row">
+ <hr >
 
                 <div class="col-sm-12 my-auto text-center ">
                     <h2>Form</h2>
@@ -58,59 +97,77 @@
 
                 <div class="col-sm-12 my-auto text-center">
                     <p>Fill out this form</p>
+
+                    <hr>
                 </div>
             </div>
 
             <form action="javascript:madlib();">
-                <div class="row py-5">
 
+    <div class="row py-5">
 
-                    <div class="col-sm-6">
-                        <div class="mb-3">
-                            <label type="text" for="noun">Noun</label><br>
-                            <input type="text" id="noun" name="noun"><br>
-                        </div>
-                        <div class="mb-3">
-                            <label type="text" for="adjective">Adjective</label><br>
-                            <input type="text" id="adjective" name="adjective"><br>
-                        </div>
-                        <div type="text" class="mb-3">
-                            <label for="object">Object</label><br>
-                            <input type="text" id="object" name="object"><br>
-                        </div>
-                        <div type="text" class="mb-3">
-                            <label for="sound">Sound</label><br>
-                            <input type="text" id="sound" name="sound"><br>
-                        </div>
-                        <div type="text" class="mb-3">
-                            <label for="emotion">Emotion</label><br>
-                            <input type="text" id="emotion" name="emotion"><br>
-                        </div>
-                    </div>
-                    <div type="text" class="col-sm-6">
-                        <div class="mb-3">
-                            <label for="colour">Colour</label><br>
-                            <input type="text" id="colour" name="colour"><br>
-                        </div>
-                        <div class="mb-3">
-                            <label type="text" for="name">Name</label><br>
-                            <input type="text" id="name" name="name"><br>
-                        </div>
-                        <div type="text" class="mb-3">
-                            <label for="pluralNoun">Plural noun</label><br>
-                            <input type="text" id="pluralNoun" name="pluralNoun"><br>
-                        </div>
-                        <div type="text" class="mb-3">
-                            <label for="foodItem">Food item</label><br>
-                            <input type="text" id="food item" name="foodItem"><br>
-                        </div>
+        <div class="col-sm-6">
 
-                        <div type="text" class="mb-3">
-                            <label for="">Number</label><br>
-                            <input type="text" id="number" name="number"><br>
-                        </div>
+            <div class="mb-3">
+                <label class="form-label" for="noun"><div class="ibm-plex-mono-semibold">Noun</div></label>
+                <input type="text" class="form-control" id="noun" placeholder="Enter a noun" name="noun">
+            </div>
 
-                    
+            <div class="mb-3">
+                <label class="form-label" for="adjective"><div class="ibm-plex-mono-semibold">Adjective</div></label>
+                <input type="text" class="form-control" id="adjective" placeholder="Enter an adjective " name="adjective">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label" for="object"><div class="ibm-plex-mono-semibold">Object</div></label>
+                <input type="text" class="form-control" id="object" placeholder="Enter an object" name="object">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label" for="sound"><div class="ibm-plex-mono-semibold">Sound</div></label>
+                <input type="text" class="form-control" id="sound" placeholder="Enter a sound" name="sound">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label" for="emotion"><div class="ibm-plex-mono-semibold">Emotion</div></label>
+                <input type="text" class="form-control" id="emotion" placeholder="Enter an emotion" name="emotion">
+            </div>
+
+        </div>
+
+        <div class="col-sm-6">
+
+            <div class="mb-3">
+                <label class="form-label" for="colour"><div class="ibm-plex-mono-semibold">Colour</div></label>
+                <input type="text" class="form-control" id="colour" placeholder="Enter a colour" name="colour">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label" for="name"><div class="ibm-plex-mono-semibold">Name</div></label>
+                <input type="text" class="form-control" id="name" placeholder="Enter a name" name="name">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label" for="pluralNoun"><div class="ibm-plex-mono-semibold">Plural Noun</div></label>
+                <input type="text" class="form-control" id="pluralNoun" placeholder="Enter a plural noun" name="pluralNoun">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label" for="foodItem"><div class="ibm-plex-mono-semibold">Food Item</div></label>
+                <input type="text" class="form-control" id="foodItem" placeholder="Enter a food item" name="foodItem">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label"><div class="ibm-plex-mono-semibold">Number</div></label><br>
+
+                <input type="radio" id="one" name="number" value="1">
+                <label for="one">1</label><br>
+
+                <input type="radio" id="five" name="number" value="5">
+                <label for="five">5</label><br>
+
+                <input type="radio" id="ten" name="number" value="10">
+                <label for="ten">10</label>
 
                     </div>
                     </div>
@@ -119,44 +176,112 @@
 
                         <br>
 
-                    <div class="d-grid text-center">
+                    <div class="  d-grid text-center">
                         <button type="submit" class="btn btn-primary">Submit</button>
                         <br>
                     </div>
 
+                    <div class=" col-sm-4 d-grid text-center">
+                        <button type="button" id="maintext" class="btn btn-primary">Generate Story</button>
+                        <br>
+                    </div>
+
+                      <div class=" col-sm-4 d-grid text-center">
+                        <button type="button" id="shuffle" class="btn btn-primary">Shuffle</button>
+                        <br>
+                    </div>
+                    
+                      <div class=" col-sm-4 d-grid text-center">
+                        <button type="button" id="highlightText" class="btn btn-primary">Highlight Words</button>
+                        <br>
+                    </div>
+
+</div>
                 </div>
             </form>
         </div>
 
     </section>
 
-    <section id="story_output">
+<br>
+
+    <div class=" container">
+    <div class="row">
+
+        <div class=" col-sm-12 ibm-plex-mono-bold ">
+
+            <h3 class="text-center">MadLib</h3>
+        </div>
+
+    </div>
+</div>
+
+<br>
+    <section id="story_output" class="SecBody">
 
 
 
+
+ 
+
+    </section>
+     
+    <hr>
+       
+    <br>
+<div class=" container">
+    <div class="row">
+
+        <div class=" col-sm-12 ibm-plex-mono-bold ">
+
+            <h3 class="text-center">Shuffle</h3>
+        </div>
+
+    </div>
+</div>
+     <br>
+     <hr>
+
+     <section id="Shuffle_output" class="SecBody">
+
+
+
+
+ 
 
     </section>
 
-    <section id="course_reflection">
-
-
-    </section>
+  
 
 </body>
 
-<footer>
 
-    <div class="container-fluid text-white">
-        <div class="row">
+<footer class="bg-dark text-white mt-5">
+    <div class="container py-4">
+        <div class="row text-center">
 
-            <div class="col-sm-12 bg-dark">
-                <p class="my-2 py-2 ">Madlibs - By Vuyisile Dube-Banda</p>
+            <div class="col-sm-6 text-center text-sm-start">
+              <a href="#Header" class="text-white text-decoration-none"><h5 class="fw-bold">Mad Libs</h5></a> 
+                
+            </div>
+
+            <div class="col-sm-6 text-center text-sm-end mt-3 mt-sm-0">
+                
+                <a href="#form" class="text-white text-decoration-none">Play Now</a>
             </div>
 
         </div>
-    </div>
 
+        <hr >
+
+        <div class="text-center">
+            <p class="mb-0 small">
+               Madlibs - By Vuyisile Dube-Banda
+            </p>
+        </div>
+    </div>
 </footer>
+
 
 <script src="js/madlibs.js"></script>
 
